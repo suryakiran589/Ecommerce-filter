@@ -151,7 +151,7 @@ const Home = () => {
     <div>
 
   <div className="fixed z-30 h-14 w-screen flex flex-col items-center  justify-center bg-[#2874f0]">
-        <input type="text" className="outline-none p-2 w-2/5" value={searchText} onFocus={() => {setShowSearchResults(true)}} onChange={(e)=>setSearchText(e.target.value)}/>
+        <input type="text" placeholder="Search for products, brands and more" className="outline-none p-2 w-2/5 rounded-sm" value={searchText} onFocus={() => {setShowSearchResults(true)}} onChange={(e)=>setSearchText(e.target.value)}/>
         
       {showSearchResults && <div className=" w-screen  absolute h-[100vw]" onClick={() => {setShowSearchResults(false)}}>
         
